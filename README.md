@@ -81,7 +81,7 @@ python pyexhume.py echantillon.exe -o resultats
 Aucune dépendance Python : un fichier, c'est tout.
 
 ```bash
-git clone https://github.com/<ton-user>/pyexhume.git
+git clone https://github.com/uhqskid-coder/pyexhume.git
 cd pyexhume
 python pyexhume.py --help
 ```
